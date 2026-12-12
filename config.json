@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "note": "شاشة: كل حاجة هنا بتتحدث من غير APK. الأجهزة والتوكن مش هنا.",
   "strings": {
     "app_title": "شاشة",
@@ -16,7 +16,8 @@
     "later": "بعدين",
     "retry": "حاول تاني",
     "wol_note": "لو الشاشة مقفولة، لازم تكون خاصية Mobile Connectivity أو Network Standby مفتوحة في إعدادات الشاشة.",
-    "allow_note": "لو ظهرت رسالة Allow على الشاشة اقبلها مرة واحدة."
+    "allow_note": "لو ظهرت رسالة Allow على الشاشة اقبلها مرة واحدة.",
+    "helper_apk_url": "https://drive.google.com/file/d/1vATmxAiqGVgAP3RHo6m82FhgD5BNy7wz/view"
   },
   "voice": [
     "اطفي الشاشة",
