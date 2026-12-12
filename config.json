@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "note": "شاشة: كل حاجة هنا بتتحدث من غير APK. الأجهزة والتوكن مش هنا.",
   "strings": {
     "app_title": "شاشة",
@@ -94,7 +94,7 @@
   "model": {
     "url": "https://alphacephei.com/vosk/models/vosk-model-small-ar-tn-0.1-linto.zip",
     "size": 165703754,
-    "sha256": ""
+    "sha256": "dec314da301a22ceee91a9c7121f469e17f6be9dbb6fce8c3d37739a20d16b38"
   },
   "ui": {
     "url": "",
