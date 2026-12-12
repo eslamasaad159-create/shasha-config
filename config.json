@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "note": "شاشة: كل حاجة هنا بتتحدث من غير APK. الأجهزة والتوكن مش هنا.",
+  "strings": {
+    "app_title": "شاشة",
+    "not_connected": "مش متوصل",
+    "devices": "الشاشات",
+    "add_device": "إضافة شاشة",
+    "rename": "إعادة تسمية",
+    "delete": "حذف",
+    "talk": "اتكلم",
+    "listening": "بسمع… اتكلم",
+    "voice_ready": "الصوت جاهز",
+    "voice_needs_model": "الصوت محتاج ينزّل موديل اللغة العربي مرة واحدة (158 ميجا).\nبعد كده بيشتغل من غير نت خالص، والريموت شغال عادي من غير الصوت.",
+    "download": "نزّل",
+    "later": "بعدين",
+    "retry": "حاول تاني",
+    "wol_note": "لو الشاشة مقفولة، لازم تكون خاصية Mobile Connectivity أو Network Standby مفتوحة في إعدادات الشاشة.",
+    "allow_note": "لو ظهرت رسالة Allow على الشاشة اقبلها مرة واحدة."
+  },
+  "voice": [
+    "اطفي الشاشة",
+    "قفل الشاشة",
+    "شغل الشاشة",
+    "افتح التلفزيون",
+    "زود الصوت",
+    "ارفع الصوت",
+    "وطي الصوت",
+    "نزل الصوت",
+    "كتم الصوت",
+    "افتح يوتيوب",
+    "شغل نتفليكس",
+    "قناة التالي",
+    "قناة السابق",
+    "قائمة القنوات",
+    "ارجع",
+    "الرئيسية",
+    "وقف",
+    "كمل",
+    "معلومات",
+    "قناة واحد",
+    "قناة اثنين",
+    "قناة ثلاثة",
+    "قناة اربعة",
+    "قناة خمسة",
+    "قناة ستة",
+    "قناة سبعة",
+    "قناة ثمانية",
+    "قناة تسعة",
+    "قناة عشرة"
+  ],
+  "brands": {
+    "SAMSUNG": {
+      "ws_port": 8002,
+      "rest_port": 8001,
+      "dial_port": 8080,
+      "needs_token": true,
+      "power_on": "wol",
+      "power_note": "Mobile Connectivity"
+    },
+    "LG": {
+      "ws_port": 3000,
+      "needs_pairing": true,
+      "power_on": "wol"
+    },
+    "ROKU": {
+      "ecp_port": 8060,
+      "needs_token": false,
+      "power_on": "wol",
+      "power_note": "Fast TV start"
+    },
+    "ANDROID_TV": {
+      "dial_port": 8080,
+      "keys": false,
+      "power_on": "wol"
+    }
+  },
+  "apps": {
+    "SAMSUNG": {
+      "YouTube": "111299001912",
+      "Netflix": "3201907018807",
+      "Plex": "3201512006963"
+    },
+    "ROKU": {
+      "YouTube": "837",
+      "Netflix": "12",
+      "Plex": "13535"
+    },
+    "LG": {
+      "YouTube": "youtube.leanback.v4",
+      "Netflix": "netflix"
+    }
+  },
+  "model": {
+    "url": "https://alphacephei.com/vosk/models/vosk-model-small-ar-tn-0.1-linto.zip",
+    "size": 165703754,
+    "sha256": ""
+  },
+  "ui": {
+    "url": "",
+    "sha256": ""
+  }
+}
